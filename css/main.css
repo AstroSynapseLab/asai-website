@@ -1,0 +1,187 @@
+@font-face {
+  font-family: 'SF Pro Text';
+  src: url('../assets/fonts/SFProText-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'SF Pro Text';
+  src: url('../assets/fonts/SFProText-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+}
+
+body {
+  background-color: black;
+  color: white;
+  font-family: 'SF Pro Text', sans-serif;
+  font-weight: 400;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid white;
+  opacity: 1 !important;
+  margin: 0;
+}
+
+.container {
+  max-width: 1140px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: white !important;
+}
+
+a {
+  color: white !important;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+nav {
+  margin-top: 50px;
+  margin-bottom: 6em;
+}
+
+nav .btn {
+  background-color: black;
+  border-color: white;
+  border-radius: 0;
+  text-decoration: none;
+  height: 36px;
+}
+
+.navbar-brand {
+  color: white !important;
+}
+
+nav .btn:hover {
+  color: black !important;
+  background-color: white;
+}
+
+nav .btn:hover svg {
+  stroke: black;
+}
+
+.feather-icon {
+  width: 24px !important;
+  height: 24px !important;
+}
+
+.logo {
+  width: 90%;
+}
+
+.sub-menu h5 {
+  font-size: 20px;
+  font-weight: 400;
+}
+
+table i,
+table svg {
+  margin-left: 5em;
+}
+
+.top-hr {
+  margin-bottom: 6em;
+}
+
+.bottom-hr {
+  margin-top: 6em;
+  margin-bottom: 6em;
+}
+
+.contacts {
+  margin-bottom: 15px;
+}
+
+.contacts .btn {
+  background-color: black;
+  color: white;
+  border: 1px solid white;
+  width: 60px;
+  border-radius: 0;
+}
+
+.contacts .btn:hover {
+  color: black;
+  background-color: white;
+}
+
+.contacts .btn:hover svg {
+  stroke: black;
+}
+
+.btn:hover .disc-icon {
+  fill: black;
+}
+
+.large-icon {
+  float: right;
+  width: 48px;
+  height: 48px;
+  stroke: white;
+}
+
+/* About section show/hide */
+.about-section {
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: max-height 0.4s ease, opacity 0.3s ease;
+}
+
+.about-section--active {
+  max-height: 2000px;
+  opacity: 1;
+}
+
+@media screen and (max-width: 1024px) {
+  .logo {
+    width: 100%;
+    margin-bottom: 3em;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .large-icon {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+@media only screen and (max-width: 576px) {
+  nav {
+    margin-top: 10px;
+    margin-bottom: 2em;
+  }
+
+  .navbar-menu {
+    margin-top: 2em;
+  }
+
+  .navbar-menu .row > * {
+    padding-right: calc(var(--bs-gutter-x) * .40) !important;
+    padding-left: calc(var(--bs-gutter-x) * .40) !important;
+  }
+
+  .sub-menu table {
+    width: 100%;
+  }
+
+  .top-hr {
+    margin-bottom: 3em;
+  }
+
+  .bottom-hr {
+    margin-top: 3em;
+    margin-bottom: 3em;
+  }
+}
